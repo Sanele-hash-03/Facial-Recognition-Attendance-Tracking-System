@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Glassmorphism Card Style */
+  .glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  }
+
+  /* Video Container Overlay styling */
+  .video-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+  }
+
+  /* The Face Detection Box Animation */
+  .face-box {
+    position: absolute;
+    border: 2px solid #3b82f6; /* Blue-500 */
+    border-radius: 4px;
+    transition: all 0.1s ease-out;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+    pointer-events: none;
+    z-index: 10;
+  }
+}
+
+body {
+  @apply bg-slate-50;
+  background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+  background-size: 20px 20px;
+}
